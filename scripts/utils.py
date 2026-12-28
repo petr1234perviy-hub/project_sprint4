@@ -108,7 +108,7 @@ class MultimodalCalorieModel(nn.Module):
         #    nn.GELU()
         #)
 
-        #fusion_dim = hidden_dim + hidden_dim + (hidden_dim // 2)
+        # fusion_dim = hidden_dim + hidden_dim + (hidden_dim // 2)
         #self.head = nn.Sequential(
         #    nn.Linear(fusion_dim, hidden_dim),
         #    nn.LayerNorm(hidden_dim),

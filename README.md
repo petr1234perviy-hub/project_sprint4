@@ -17,7 +17,7 @@
 * директория models содержит веса моделей и скейлеры
 * - mass_scaler_train.joblib
 * - mass_scaler_test.joblib
-* - dish_merged.csv - трансформированный датафрейм
+* - dish_merged.csv -  трансформированный датафрейм
 * - best_model.pth - веса модели (https://disk.yandex.by/d/PiVXpyhrSk-IvA)
 * config_train.json - файл тренировочной конфигурации
 * config_test.json - файл тестовой конфигурации
